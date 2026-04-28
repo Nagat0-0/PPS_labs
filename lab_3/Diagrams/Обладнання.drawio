@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="Страница-1" id="CJ1zmDKyj2toHe8Xcqym">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-1" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="На складі&#xa;entry/ ДодатиВБазуНаявності&#xa;do/ Зберігання&#xa;exit/ ПрибратиЗНаявності" vertex="1">
+          <mxGeometry height="112" width="216" x="258" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-2" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Резервування&#xa;entry/ ЗакріпитиЗаЗаявкою&#xa;do/ ОчікуванняВидачі&#xa;exit/ СформуватиНакладну" vertex="1">
+          <mxGeometry height="112" width="216" x="258" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-3" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="В експлуатації&#xa;entry/ ДодатиВБазу&#xa;do/ МаршрутизаціяТрафіку&#xa;exit/ ЗнятиЗМоніторингу" vertex="1">
+          <mxGeometry height="112" width="243" x="244.5" y="528.5" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-4" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="В ремонті&#xa;entry/ ВідправитиВСервіс&#xa;do/ ДіагностикаТаРемонт&#xa;exit/ ЗабратиЗРемонту" vertex="1">
+          <mxGeometry height="112" width="244" x="239" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-5" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Списання&#xa;entry/ ВидалитиЗБази&#xa;do/ ЗберіганняНаСкладіБраку&#xa;exit/ ПідготуватиАктУтилізації" vertex="1">
+          <mxGeometry height="112" width="262" x="230" y="948" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-6" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Утилізація&#xa;entry/ ПередатиПідряднику&#xa;do/ Знищення&#xa;exit/ АрхівуватиЗапис" vertex="1">
+          <mxGeometry height="112" width="216" x="253" y="1158" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry x="636" y="794" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-10" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry x="486" y="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-12" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-1" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.23;exitY=1;entryX=0.23;entryY=0;rounded=0;" target="jpSKmITPcFaMuPHLC6ST-2" value="[є_заявка]">
+          <mxGeometry relative="1" x="-0.3233" y="10" as="geometry">
+            <mxPoint y="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="257" y="269" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-13" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-2" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="jpSKmITPcFaMuPHLC6ST-3" value="[встановлено]/ЗапуститиВРоботу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-14" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-2" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.77;exitY=0;entryX=0.77;entryY=1;rounded=0;" target="jpSKmITPcFaMuPHLC6ST-1" value="[відміна]/ПовернутиНаПолицю">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="474" y="269" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-17" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-3" style="startArrow=none;;fillColor=none;;entryX=1;entryY=0.75;rounded=0;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=1;" target="jpSKmITPcFaMuPHLC6ST-3" value="ОпитуванняSNMP(ip) / Оновити аптайм ">
+          <mxGeometry relative="1" x="-0.5065" y="-11" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="780" y="590" />
+            </Array>
+            <mxPoint x="550" y="650" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-18" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-3" style="curved=1;startArrow=none;;fillColor=none;;exitX=0;exitY=0.86;entryX=0.27;entryY=0;rounded=0;" target="jpSKmITPcFaMuPHLC6ST-4" value="[поломка]/Демонтувати">
+          <mxGeometry relative="1" x="-0.5875" y="27" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="46" y="689" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-20" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-4" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="jpSKmITPcFaMuPHLC6ST-5" value="[не_підлягає_ремонту]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-21" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-5" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="jpSKmITPcFaMuPHLC6ST-6" value="[накопичилась_партія]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-22" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-6" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.51;entryY=0;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="361" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-23" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-4" style="html=1;verticalAlign=bottom;endArrow=block;curved=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="jpSKmITPcFaMuPHLC6ST-3" value="[відремонтовано]/ПовернутиКлієнту">
+          <mxGeometry relative="1" width="80" x="-0.1576" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="550" y="766" />
+              <mxPoint x="550" y="641" />
+            </Array>
+            <mxPoint x="370" y="710" as="sourcePoint" />
+            <mxPoint x="450" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-25" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="346" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-26" edge="1" parent="1" source="jpSKmITPcFaMuPHLC6ST-25" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;НадходженняНаСклад&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="361" y="108" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jpSKmITPcFaMuPHLC6ST-27" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="346" y="1320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

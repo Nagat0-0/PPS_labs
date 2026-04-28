@@ -1,0 +1,152 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.3">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-54" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Абонент" vertex="1">
+          <mxGeometry height="918" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-55" parent="ZK0ck6im-QTbpeDTpA1X-54" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry width="10" x="12.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-80" parent="ZK0ck6im-QTbpeDTpA1X-54" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="753" width="10" x="12.5" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-56" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Інтерфейс" vertex="1">
+          <mxGeometry height="918" width="163" x="307" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-57" parent="ZK0ck6im-QTbpeDTpA1X-56" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="706" width="10" x="76" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-58" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Сервер білінгу" vertex="1">
+          <mxGeometry height="918" width="150" x="599" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-59" parent="ZK0ck6im-QTbpeDTpA1X-58" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="498" width="10" x="70" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-60" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Платіжний шлюз" vertex="1">
+          <mxGeometry height="918" width="150" x="870" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-61" parent="ZK0ck6im-QTbpeDTpA1X-60" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-62" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="База даних" vertex="1">
+          <mxGeometry height="918" width="150" x="1070" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-63" parent="ZK0ck6im-QTbpeDTpA1X-62" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-64" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Комутатор" vertex="1">
+          <mxGeometry height="918" width="150" x="1270" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-65" parent="ZK0ck6im-QTbpeDTpA1X-64" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-66" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-80" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-57" value="1: Запит на поповнення">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="127" />
+            </Array>
+            <mxPoint x="150" y="60" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-67" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-57" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-80" value="2: Форма оплати">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="253" y="179" />
+            </Array>
+            <mxPoint x="80" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-68" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-80" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-57" value="3: Введення суми та реквізитів">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="231" />
+            </Array>
+            <mxPoint x="70" y="240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-69" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-57" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-59" value="4: Передача даних транзакції">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-70" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-59" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-61" value="5: Запит на зняття коштів">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="818" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-71" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-61" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-59" value="6: Підтвердження оплати">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="821" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-72" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-59" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-63" value="7: Оновлення балансу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="918" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-73" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-63" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-59" value="8: Успішне збереження">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="921" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-74" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-59" style="curved=1;endArrow=block;rounded=0;" target="ZK0ck6im-QTbpeDTpA1X-59" value="9: Перевірка статусу доступу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="729" y="543" />
+              <mxPoint x="729" y="573" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-75" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-59" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-65" value="10: Команда на розблокування порту">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1018" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-76" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-64" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-59" value="11: Підтвердження включення">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1021" y="677" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-77" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-59" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=cross;" target="ZK0ck6im-QTbpeDTpA1X-60" value="12: Закриття платіжної сесії">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="729" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-78" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-59" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-57" value="13: Відправка квитанції">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="543" y="781" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZK0ck6im-QTbpeDTpA1X-79" edge="1" parent="1" source="ZK0ck6im-QTbpeDTpA1X-57" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="ZK0ck6im-QTbpeDTpA1X-80" value="14: Повідомлення про успіх">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="253" y="833" />
+            </Array>
+            <mxPoint x="110" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

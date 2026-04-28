@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="Страница-1" id="BSlJGAJ-alocSNkTtjrK">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-1" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Прийняти звернення" vertex="1">
+          <mxGeometry height="40" width="169" x="170" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-2" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Діагностика лінії" vertex="1">
+          <mxGeometry height="40" width="141" x="184" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-3" parent="1" style="rhombus;strokeWidth=2;whiteSpace=wrap;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="240" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-4" parent="1" style="shape=line;strokeWidth=9;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="14" width="74" x="217" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-6" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Оформити заявку на виїзд" vertex="1">
+          <mxGeometry height="40" width="207" x="20" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-7" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Відремонтувати на місці" vertex="1">
+          <mxGeometry height="40" width="202" x="22" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-8" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Перезавантажити порт дистанційно" vertex="1">
+          <mxGeometry height="64" width="216" x="277" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-9" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Оновити конфігурацію роутера" vertex="1">
+          <mxGeometry height="64" width="216" x="277" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-34" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Bw0ytFNb5o6kqV-0y70P-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-10" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Закрити заявку в БД" vertex="1">
+          <mxGeometry height="40" width="167" x="172" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-11" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Надіслати SMS клієнту" vertex="1">
+          <mxGeometry height="40" width="180" x="165.5" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-15" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-1" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-16" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-2" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.51;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-17" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-3" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.01;exitY=0.7;entryX=0.5;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-6" value="[Фізична поломка]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="123" y="329" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-18" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-6" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-19" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-7" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.12;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="123" y="569" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-20" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-3" style="curved=1;startArrow=none;;fillColor=none;;exitX=1.01;exitY=0.7;entryX=0.5;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-8" value="[Програмна помилка]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="329" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-21" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-8" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-22" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-9" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.89;entryY=0;rounded=0;" target="Bw0ytFNb5o6kqV-0y70P-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="569" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-23" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-4" style="startArrow=none;;fillColor=none;;entryX=0.5;entryY=0;rounded=0;entryDx=0;entryDy=0;exitX=0.517;exitY=0.687;exitDx=0;exitDy=0;exitPerimeter=0;" target="Bw0ytFNb5o6kqV-0y70P-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="256" y="610" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-27" edge="1" parent="1" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;entryDx=0;entryDy=0;" target="Bw0ytFNb5o6kqV-0y70P-33" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="255.5" y="820" as="sourcePoint" />
+            <mxPoint x="255.5" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-31" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="240" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-32" edge="1" parent="1" source="Bw0ytFNb5o6kqV-0y70P-31" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Bw0ytFNb5o6kqV-0y70P-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bw0ytFNb5o6kqV-0y70P-33" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="240.5" y="878" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

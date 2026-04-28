@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="Страница-1" id="UKd86jGgEy-VAQZssrLf">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-122" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Створення заявки&#xa;entry/ ЗаписатиСутьПроблеми&#xa;do/ ПошукКлієнтаВБазі&#xa;exit/ ПризначитиID" vertex="1">
+          <mxGeometry height="112" width="235" x="-460" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-123" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Перебування в черзі&#xa;entry/ ВизначитиПріоритет&#xa;do/ ОчікуванняОператора&#xa;exit/ ЗмінитиСтатусНаАктивну" vertex="1">
+          <mxGeometry height="112" width="232" x="-459" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-124" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Віддалена діагностика&#xa;entry/ ВідкритиКарткуКлієнта&#xa;do/ ПеревіркаЗ&#39;єднання&#xa;exit/ ЗберегтиРезультат" vertex="1">
+          <mxGeometry height="136" width="233" x="-459" y="537" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-125" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Ремонт&#xa;entry/ ПризначитиМонтажника&#xa;do/ ФізичнийРемонт&#xa;exit/ СписатиМатеріали" vertex="1">
+          <mxGeometry height="112" width="239" x="-476" y="771" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-126" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Перевірка якості&#xa;entry/ ДзвінокАбоненту&#xa;do/ Опитування&#xa;exit/ ЗаписатиВідгук" vertex="1">
+          <mxGeometry height="112" width="216" x="-464" y="1009" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-127" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Закриття&#xa;entry/ ЗберегтиІсторію&#xa;do/ ЗмінитиСтатусНаЗакрита &#xa;exit/ АрхівуватиЗаявку" vertex="1">
+          <mxGeometry height="112" width="216" x="-464" y="1191" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-130" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry x="-123" y="827" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-131" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry x="-63" y="1037" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-133" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-122" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;exitDx=0;exitDy=0;" target="yxFqcmE8vMvuVH_E17HS-123" value="[дані_валідні]/ПередатиВHelpdesk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-342.5" y="229" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-134" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-123" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-124" value="[оператор_вільний]/ВзятиВРоботу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-138" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-124" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.22;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-125" value="[потрібен_майстер]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-453" y="722" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-139" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-124" style="curved=1;startArrow=none;;fillColor=none;;exitX=0;exitY=0.75;entryX=0.04;entryY=0;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-126" value="[вирішено_дистанційно]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-750" y="762" />
+              <mxPoint x="-750" y="972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-140" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-125" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.25;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-126" value="[роботи_виконано]">
+          <mxGeometry relative="1" x="0.3375" y="26" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-580" y="949" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-141" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-126" style="curved=1;startArrow=none;;fillColor=none;;exitX=1;exitY=0.04;entryX=0.74;entryY=1;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-125" value="[проблема_залишилась]/ПовернутиМайстра">
+          <mxGeometry relative="1" x="-0.2973" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-140" y="919" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-142" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-126" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-127" value="[претензій_немає]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-143" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-149" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.52;entryY=0;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-356" y="1369" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-145" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-124" style="html=1;verticalAlign=bottom;endArrow=block;curved=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="yxFqcmE8vMvuVH_E17HS-124" value="ПерезавантажитиПорт() / ЛогуватиДію">
+          <mxGeometry relative="1" width="80" x="0.511" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-20" y="630" />
+            </Array>
+            <mxPoint x="-225" y="649" as="sourcePoint" />
+            <mxPoint x="-145" y="649" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-148" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-146" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="yxFqcmE8vMvuVH_E17HS-122" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;ЗверненняАбонента&lt;/span&gt;">
+          <mxGeometry relative="1" x="-0.4323" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-146" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="-358" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-151" edge="1" parent="1" source="yxFqcmE8vMvuVH_E17HS-127" style="curved=1;startArrow=none;;fillColor=none;;exitX=0.5;exitY=1;entryX=0.52;entryY=0;rounded=0;" target="yxFqcmE8vMvuVH_E17HS-149" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-356" y="1303" as="sourcePoint" />
+            <mxPoint x="-356" y="1369" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yxFqcmE8vMvuVH_E17HS-149" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="-371.5" y="1360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
